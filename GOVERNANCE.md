@@ -31,4 +31,4 @@ Granted via GitHub's native `Triage` repository role:
 
 ## How to get involved
 
-Leave a short note in [GitHub Discussions](https://github.com/lymvista/DeskDive/discussions) or mention your platform setup and interest directly in an issue or PR comment.
+Leave a short note in [GitHub Discussions](https://github.com/lymvista/DeskDive/discussions), mention your platform setup and interest directly in an issue or PR comment, or message `lymvista` on X at [@ylfogo](https://x.com/ylfogo).
